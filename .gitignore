@@ -1,0 +1,61 @@
+# AI武侠角色定位 - Git忽略规则
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 编辑器文件
+.vscode/
+.idea/
+.workbuddy/
+*.swp
+*.swo
+*~
+
+# 临时文件
+*.tmp
+*.temp
+*.log
+
+# 备份文件
+*.bak
+*.backup
+*.old
+
+# 个人配置
+.env
+.env.local
+.env.*.local
+
+# 输出文件（自动生成）
+output/
+dist/
+build/
+
+# 依赖目录
+node_modules/
+vendor/
+
+# 缓存
+.cache/
+*.cache
+
+# 大型资源文件
+*.psd
+*.ai
+*.sketch
+*.fig
+
+# 敏感信息
+secrets/
+config/secrets.yml
+config/secrets.yaml
+
+# 测试生成文件
+coverage/
+.nyc_output/
+
+# 操作系统文件
+$RECYCLE.BIN/
+.Trashes/
