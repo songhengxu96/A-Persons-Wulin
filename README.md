@@ -1,4 +1,4 @@
-# 🏯 AI武侠角色定位
+# 🏯 一个人的武林
 
 > "飞雪连天射白鹿，笑书神侠倚碧鸳"
 
@@ -8,7 +8,7 @@
 
 ## 📖 项目简介
 
-本项目参考 [agency-agents](https://github.com/pontusab/agency-agents) 的设计理念，结合中国武侠文化，为技术团队提供一套完整的角色定义体系。
+本项目参考 [agency-agents](https://github.com/msitarzewski/agency-agents) 的设计理念，结合中国武侠文化，为技术团队提供一套完整的角色定义体系。
 
 每个角色都包含：
 - 🎭 **身份定位** - 武侠背景与现代岗位的映射
@@ -138,8 +138,8 @@
 ### 1. 克隆仓库
 
 ```bash
-git clone <repository-url>
-cd AI武侠角色定位
+git clone git@github.com:songhengxu96/A-Persons-Wulin.git
+cd A-Persons-Wulin
 ```
 
 ### 2. 查看角色
@@ -223,7 +223,7 @@ cat roles/engineering/令狐冲-前端工程师.md
 
 ## 📚 参考资源
 
-- [agency-agents](https://github.com/pontusab/agency-agents) - 灵感来源
+- [agency-agents](https://github.com/msitarzewski/agency-agents) - 灵感来源
 - [金庸作品集](https://zh.wikipedia.org/wiki/金庸) - 武侠文化基础
 - [Claude Code](https://docs.anthropic.com/en/docs/agents-and-tools/claude-code/overview) - AI 角色应用
 
